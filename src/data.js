@@ -1,0 +1,58 @@
+// ДЕМО-ДАННЫЕ: примеры карточек портфолио.
+// Замените заголовки, описания и изображения на свои реальные работы.
+export const photoWorks = [
+  {
+    id: 1,
+    title: 'Демо-работа №1',
+    description: 'Пример описания фотоработы: короткий текст, который показывается в карточке портфолио.',
+    category: 'Архитектура',
+    image: '/images/portfolio/windmill.webp',
+    isActive: true,
+    order: 1,
+  },
+  {
+    id: 2,
+    title: 'Демо-работа №2',
+    description: 'Пример описания фотоработы: короткий текст, который показывается в карточке портфолио.',
+    category: 'Косплей',
+    image: '/images/portfolio/cosplay-portrait.webp',
+    isActive: true,
+    order: 2,
+  },
+  {
+    id: 3,
+    title: 'Демо-работа №3',
+    description: 'Пример описания фотоработы: короткий текст, который показывается в карточке портфолио.',
+    category: 'Пейзаж',
+    image: '/images/portfolio/sunset-silhouette.webp',
+    isActive: false,
+    order: 3,
+  },
+  {
+    id: 4,
+    title: 'Демо-работа №4',
+    description: 'Пример описания фотоработы: короткий текст, который показывается в карточке портфолио.',
+    category: 'Портрет',
+    image: '/images/portfolio/pine-portrait.webp',
+    isActive: true,
+    order: 4,
+  },
+  {
+    id: 5,
+    title: 'Демо-работа №5',
+    description: 'Пример описания фотоработы: короткий текст, который показывается в карточке портфолио.',
+    category: 'Портрет',
+    image: '/images/portfolio/flower-crown-portrait.webp',
+    isActive: false,
+    order: 5,
+  },
+  {
+    id: 6,
+    title: 'Демо-работа №6',
+    description: 'Пример описания фотоработы: короткий текст, который показывается в карточке портфолио.',
+    category: 'Портрет',
+    image: '/images/portfolio/forest-portrait.webp',
+    isActive: true,
+    order: 6,
+  },
+];

@@ -1,0 +1,29 @@
+{
+  "name": "lightframe-react",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.cjs",
+    "start:dev": "node scripts/dev.cjs",
+    "db:start": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/start-db.ps1",
+    "db:setup": "node scripts/init-db.cjs",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "node server/app.cjs",
+    "check:repo": "node scripts/check-public-repo.cjs"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "bcrypt": "^6.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.0.2",
+    "mysql2": "^3.24.6",
+    "react": "latest",
+    "react-dom": "latest",
+    "sharp": "^0.33.5",
+    "vite": "latest"
+  }
+}

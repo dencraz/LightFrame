@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.vite/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Local database & backups
+mysql-local/
+backups/
+
+# Uploaded photos (public site files and private client originals)
+server/uploads/
+server/private-uploads/
+server/.tmp-uploads/
+
+# Logs, archives & OS files
+*.log
+*.zip
+*.rar
+*.7z
+.DS_Store
+Thumbs.db
+
+# Service file of the export script
+.lightframe-export
